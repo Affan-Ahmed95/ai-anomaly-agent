@@ -1,0 +1,9 @@
+# Secrets and local environment files
+.env
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+
+# macOS metadata
+.DS_Store

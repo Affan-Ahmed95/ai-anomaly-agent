@@ -1,0 +1,51 @@
+==========================================================================
+DAILY E-COMMERCE ANOMALY BRIEF (EXECUTIVE SUMMARY)
+Source: daily_business_metrics.xlsx | Mode: Offline Business-Insight Engine
+==========================================================================
+
+DATE: 2026-12-18
+--------------------------------------------------------------------------
+Headline: CRITICAL ALERT: Revenue dropped 59% despite 52% more traffic, while refunds surged — likely checkout/payment failure or poor ad targeting plus fulfillment issues.
+
+What Happened:
+  - Sales revenue fell 59% from a typical $31,368 to $12,920 (about $18,448 lost in one day).
+  - Completed orders dropped 55% (160 vs. ~358 normally).
+  - Visitor-to-buyer conversion collapsed 70% from 3.22% to 0.95%.
+  - Website traffic surged 52% (16,850 visits vs. ~11,115 on a typical day).
+  - Daily ad spend jumped 77% to $5,420 (typically $3,067).
+  - Refunds spiked 457% to $4,186 (typically $751.74).
+
+Root Cause Hypotheses:
+  1. Broken checkout/landing page or low-intent ad traffic: Ad spend and site visits both jumped sharply, yet shoppers stopped buying — pointing either to a technical blocker during checkout or campaigns driving unqualified clicks.
+  2. Wasted marketing spend: Paying significantly more for ads while revenue falls cuts return on ad spend steeply and accelerates daily losses.
+  3. Fulfillment, billing, or product quality issue: Refunds equaled 32% of the day's revenue — far above normal — suggesting delayed/wrong shipments, duplicate charges, or a defective product batch.
+
+Recommended Actions:
+  * P1 — Test the checkout & payment flow immediately: Place a test order across desktop and mobile, check payment gateway error logs, and confirm promo/cart pages load properly.
+  * P1 — Pause or cap the highest-spend campaigns: Freeze newly launched or scaled ad sets until traffic quality and checkout conversion return to normal.
+  * P2 — Review today's top refund reasons: Inspect support tickets, payment disputes, and warehouse/shipping alerts to isolate whether refunds stem from billing, defects, or delays.
+
+DATE: 2026-12-19
+--------------------------------------------------------------------------
+Headline: CRITICAL ALERT: Revenue dropped 67% despite 62% more traffic, while refunds surged — likely checkout/payment failure or poor ad targeting plus fulfillment issues.
+
+What Happened:
+  - Sales revenue fell 67% from a typical $31,368 to $10,336 (about $21,032 lost in one day).
+  - Completed orders dropped 63% (131 vs. ~358 normally).
+  - Visitor-to-buyer conversion collapsed 76% from 3.06% to 0.72%.
+  - Website traffic surged 62% (18,240 visits vs. ~11,268 on a typical day).
+  - Daily ad spend jumped 82% to $5,890 (typically $3,238).
+  - Refunds spiked 655% to $5,675 (typically $751.74).
+  - Trend note: Conditions worsened vs. the prior day — revenue fell another $2,584 and refunds rose an additional $1,490.
+
+Root Cause Hypotheses:
+  1. Broken checkout/landing page or low-intent ad traffic: Ad spend and site visits both jumped sharply, yet shoppers stopped buying — pointing either to a technical blocker during checkout or campaigns driving unqualified clicks.
+  2. Wasted marketing spend: Paying significantly more for ads while revenue falls cuts return on ad spend steeply and accelerates daily losses.
+  3. Fulfillment, billing, or product quality issue: Refunds equaled 55% of the day's revenue — far above normal — suggesting delayed/wrong shipments, duplicate charges, or a defective product batch.
+
+Recommended Actions:
+  * P1 — Test the checkout & payment flow immediately: Place a test order across desktop and mobile, check payment gateway error logs, and confirm promo/cart pages load properly.
+  * P1 — Pause or cap the highest-spend campaigns: Freeze newly launched or scaled ad sets until traffic quality and checkout conversion return to normal.
+  * P2 — Review today's top refund reasons: Inspect support tickets, payment disputes, and warehouse/shipping alerts to isolate whether refunds stem from billing, defects, or delays.
+
+==========================================================================

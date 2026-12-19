@@ -1,0 +1,208 @@
+{
+  "source_file": "daily_business_metrics.xlsx",
+  "rolling_window_days": 7,
+  "thresholds": {
+    "pct_change_warning": 25.0,
+    "pct_change_critical": 50.0,
+    "z_score_warning": 2.0,
+    "z_score_critical": 3.0
+  },
+  "anomalies_by_date": {
+    "2026-12-18": [
+      {
+        "metric": "Revenue",
+        "actual": 12920.0,
+        "baseline_median": 31367.55,
+        "baseline_mean": 30622.73,
+        "rolling_std": 2278.71,
+        "pct_change": -58.81,
+        "z_score": -7.77,
+        "direction": "DROP",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Orders",
+        "actual": 160.0,
+        "baseline_median": 358.0,
+        "baseline_mean": 363.86,
+        "rolling_std": 26.68,
+        "pct_change": -55.31,
+        "z_score": -7.64,
+        "direction": "DROP",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Conversion_Rate",
+        "actual": 0.0095,
+        "baseline_median": 0.0322,
+        "baseline_mean": 0.0324,
+        "rolling_std": 0.0027,
+        "pct_change": -70.5,
+        "z_score": -8.4,
+        "direction": "DROP",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Traffic",
+        "actual": 16850.0,
+        "baseline_median": 11115.0,
+        "baseline_mean": 11308.0,
+        "rolling_std": 1236.04,
+        "pct_change": 51.6,
+        "z_score": 4.48,
+        "direction": "SPIKE",
+        "severity": "CRITICAL",
+        "sentiment": "GOOD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Ad_Cost",
+        "actual": 5420.0,
+        "baseline_median": 3066.54,
+        "baseline_mean": 3302.53,
+        "rolling_std": 480.59,
+        "pct_change": 76.75,
+        "z_score": 4.41,
+        "direction": "SPIKE",
+        "severity": "CRITICAL",
+        "sentiment": "NEUTRAL",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Refunds",
+        "actual": 4185.5,
+        "baseline_median": 751.74,
+        "baseline_mean": 747.92,
+        "rolling_std": 138.64,
+        "pct_change": 456.77,
+        "z_score": 24.79,
+        "direction": "SPIKE",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      }
+    ],
+    "2026-12-19": [
+      {
+        "metric": "Revenue",
+        "actual": 10335.9,
+        "baseline_median": 31367.55,
+        "baseline_mean": 28284.07,
+        "rolling_std": 7123.69,
+        "pct_change": -67.05,
+        "z_score": -2.52,
+        "direction": "DROP",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Orders",
+        "actual": 131.0,
+        "baseline_median": 358.0,
+        "baseline_mean": 337.14,
+        "rolling_std": 82.21,
+        "pct_change": -63.41,
+        "z_score": -2.51,
+        "direction": "DROP",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Conversion_Rate",
+        "actual": 0.0072,
+        "baseline_median": 0.0306,
+        "baseline_mean": 0.029,
+        "rolling_std": 0.009,
+        "pct_change": -76.47,
+        "z_score": -2.42,
+        "direction": "DROP",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Traffic",
+        "actual": 18240.0,
+        "baseline_median": 11268.0,
+        "baseline_mean": 12228.0,
+        "rolling_std": 2350.51,
+        "pct_change": 61.87,
+        "z_score": 2.56,
+        "direction": "SPIKE",
+        "severity": "CRITICAL",
+        "sentiment": "GOOD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Ad_Cost",
+        "actual": 5890.0,
+        "baseline_median": 3237.62,
+        "baseline_mean": 3649.67,
+        "rolling_std": 906.3,
+        "pct_change": 81.92,
+        "z_score": 2.47,
+        "direction": "SPIKE",
+        "severity": "CRITICAL",
+        "sentiment": "NEUTRAL",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      },
+      {
+        "metric": "Refunds",
+        "actual": 5675.25,
+        "baseline_median": 751.74,
+        "baseline_mean": 1222.64,
+        "rolling_std": 1312.86,
+        "pct_change": 654.95,
+        "z_score": 3.39,
+        "direction": "SPIKE",
+        "severity": "CRITICAL",
+        "sentiment": "BAD",
+        "triggers": [
+          "pct_change",
+          "z_score"
+        ]
+      }
+    ]
+  }
+}
